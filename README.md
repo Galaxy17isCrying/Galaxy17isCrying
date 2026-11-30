@@ -38,20 +38,27 @@ I'm passionate about understanding how technology works, from hardware component
 
 "Learning never stops. Neither does the certificate hunting."
 
-🛠️ Languages & Technologies
+## 🛠️ Languages & Technologies
 
-Programming Languages
+### 💻 Programming Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,mysql&theme=dark" alt="Programming Languages" />
+| Language | Technology |
+|:---:|:---:|
+| 🐍 **Python** | <img src="https://skillicons.dev/icons?i=python" width="45"/> |
+| 🔵 **C** | <img src="https://skillicons.dev/icons?i=c" width="45"/> |
+| 🟣 **C++** | <img src="https://skillicons.dev/icons?i=cpp" width="45"/> |
+| ☕ **Java** | <img src="https://skillicons.dev/icons?i=java" width="45"/> |
+| 🟨 **JavaScript** | <img src="https://skillicons.dev/icons?i=js" width="45"/> |
+| 🐬 **MySQL** | <img src="https://skillicons.dev/icons?i=mysql" width="45"/> |
 
 </div>
 
-Tools & Development Environment
+### 🔧 Tools & Development Environment
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,html,css&theme=dark" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,html,css&theme=dark" />
 
 </div>
