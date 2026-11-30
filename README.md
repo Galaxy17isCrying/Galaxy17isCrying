@@ -32,13 +32,14 @@ I'm passionate about understanding how technology works, from hardware component
 
 🔧 Passionate about Computer Hardware and Networking
 
-🐛 Enjoy finding bugs, testing applications, and improving software
+🐛 QA Training
 
 📜 Always hunting for new certifications and learning opportunities
 
 "Learning never stops. Neither does the certificate hunting."
 
-## 💻 Programming Languages
+## 💻 <img width="523" height="107" alt="ascii-art-text" src="https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640" />
+
 
 <div align="center">
 
