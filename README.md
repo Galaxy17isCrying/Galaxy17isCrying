@@ -38,7 +38,7 @@ I'm passionate about understanding how technology works, from hardware component
 
 "Learning never stops. Neither does the certificate hunting."
 
-## 💻 <img width="523" height="107" alt="ascii-art-text" src="https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640" />
+## <img width="523" height="107" alt="ascii-art-text" src="https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640" />
 
 
 <div align="center">
@@ -58,7 +58,8 @@ I'm passionate about understanding how technology works, from hardware component
 
 </div>
 
-## 🔧 Tools & Technologies
+## <img width="267" height="90" alt="image" src="https://github.com/user-attachments/assets/61048c91-d2b1-4cba-ab2d-90215772cb76" />
+
 
 <div align="center">
 
