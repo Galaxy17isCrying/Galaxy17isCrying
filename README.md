@@ -38,27 +38,40 @@ I'm passionate about understanding how technology works, from hardware component
 
 "Learning never stops. Neither does the certificate hunting."
 
-## 🛠️ Languages & Technologies
-
-### 💻 Programming Languages
+## 💻 Programming Languages
 
 <div align="center">
 
-| Language | Technology |
-|:---:|:---:|
-| 🐍 **Python** | <img src="https://skillicons.dev/icons?i=python" width="45"/> |
-| 🔵 **C** | <img src="https://skillicons.dev/icons?i=c" width="45"/> |
-| 🟣 **C++** | <img src="https://skillicons.dev/icons?i=cpp" width="45"/> |
-| ☕ **Java** | <img src="https://skillicons.dev/icons?i=java" width="45"/> |
-| 🟨 **JavaScript** | <img src="https://skillicons.dev/icons?i=js" width="45"/> |
-| 🐬 **MySQL** | <img src="https://skillicons.dev/icons?i=mysql" width="45"/> |
+<table>
+<tr>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=python" width="45"/><br><b>Python</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=c" width="45"/><br><b>C</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=cpp" width="45"/><br><b>C++</b></td>
+</tr>
+<tr>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=java" width="45"/><br><b>Java</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=js" width="45"/><br><b>JavaScript</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=mysql" width="45"/><br><b>MySQL</b></td>
+</tr>
+</table>
 
 </div>
 
-### 🔧 Tools & Development Environment
+## 🔧 Tools & Technologies
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,linux,html,css&theme=dark" />
+<table>
+<tr>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=vscode" width="45"/><br><b>VS Code</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=git" width="45"/><br><b>Git</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=github" width="45"/><br><b>GitHub</b></td>
+</tr>
+<tr>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=linux" width="45"/><br><b>Linux</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=html" width="45"/><br><b>HTML5</b></td>
+<td align="center" width="180"><img src="https://skillicons.dev/icons?i=css" width="45"/><br><b>CSS3</b></td>
+</tr>
+</table>
 
 </div>
