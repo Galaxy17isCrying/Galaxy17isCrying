@@ -1,8 +1,9 @@
+
 # 👋 Hey there! I'm Galaxy17
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github.com/user-attachments/assets/25ddf522-8cbb-483a-9ee2-60ce02c2b853](https://github.com/user-attachments/assets/25ddf522-8cbb-483a-9ee2-60ce02c2b853)" alt="Galaxy17 Banner" />
+<img width="100%" src="https://github.com/user-attachments/assets/25ddf522-8cbb-483a-9ee2-60ce02c2b853" alt="Galaxy17 Banner" />
 
 🍚 **Galaxy17 LOVES rice**
 
@@ -10,7 +11,7 @@
 
 Exploring the world of Software, Hardware, Networking, and Quality Assurance.
 
-\</div>
+</div>
 
 ---
 
@@ -34,39 +35,75 @@ I'm passionate about understanding how technology works, from hardware component
 
 ---
 
-## \<img width="523" height="107" alt="ascii-art-text" src="[https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640](https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640)" />
+<div align="center">
+<img width="523" height="107" alt="ASCII Art" src="https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640" />
+</div>
 
 ### 💻 Programming Languages
 
-\<p align="left">   \<a href="[https://www.python.org/](https://www.python.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="python" width="45" height="45"/>   \</a>   \<a href="[https://en.cppreference.com/w/c](https://en.cppreference.com/w/c)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg)" alt="c" width="45" height="45"/>   \</a>   \<a href="[https://cplusplus.com/](https://cplusplus.com/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg)" alt="cplusplus" width="45" height="45"/>   \</a>   \<a href="[https://www.java.com/](https://www.java.com/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="java" width="45" height="45"/>   \</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" alt="javascript" width="45" height="45"/>   \</a> \</p>
+<p align="left">
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+  </a>
+  <a href="https://en.cppreference.com/w/c" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="45" height="45"/>
+  </a>
+  <a href="https://cplusplus.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/>
+  </a>
+  <a href="https://www.java.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
+  </a>
+</p>
 
 ### 🌐 Web Development & Database
 
-\<p align="left">   \<a href="[https://www.w3.org/html/](https://www.w3.org/html/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg)" alt="html5" width="45" height="45"/>   \</a>   \<a href="[https://www.w3schools.com/css/](https://www.w3schools.com/css/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg)" alt="css3" width="45" height="45"/>   \</a>   \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" alt="mysql" width="45" height="45"/>   \</a>   \<a href="[https://nodejs.org/](https://nodejs.org/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg)" alt="nodejs" width="45" height="45"/>   \</a>   \<a href="[https://expressjs.com/](https://expressjs.com/)" target="\_blank" rel="noreferrer">     \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg)" alt="express" width="45" height="45"/>   \</a> \</p>
+<p align="left">
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="45" height="45"/>
+  </a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="45" height="45"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/>
+  </a>
+  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="45" height="45"/>
+  </a>
+  <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express.js" width="45" height="45"/>
+  </a>
+</p>
 
 ### 🛠️ Tools & Platforms
 
-\<p align="left">
-&#x20; \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" target="\_blank" rel="noreferrer">
-&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" alt="vscode" width="45" height="45"/>
-&#x20; \</a>
-&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank" rel="noreferrer">
-&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" alt="git" width="45" height="45"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/](https://github.com/)" target="\_blank" rel="noreferrer">
-&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" alt="github" width="45" height="45"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linux.org/](https://www.linux.org/)" target="\_blank" rel="noreferrer">
-&#x20;   \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" alt="linux" width="45" height="45"/>
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45"/>
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
+  </a>
+  <a href="https://github.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
+  </a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
+  </a>
+</p>
 
 ---
 
-## \<img width="267" height="90" alt="image" src="[https://github.com/user-attachments/assets/61048c91-d2b1-4cba-ab2d-90215772cb76](https://github.com/user-attachments/assets/61048c91-d2b1-4cba-ab2d-90215772cb76)" />
+<div align="center">
 
-\<div align="center">
+<img width="267" height="90" alt="Footer Art" src="https://github.com/user-attachments/assets/61048c91-d2b1-4cba-ab2d-90215772cb76" />
 
 *Always learning, building, experimenting, and exploring new technologies.*
 
-\</div>
+🍚 **Thanks for visiting my profile!**
+
+</div>
