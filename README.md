@@ -19,7 +19,9 @@ Exploring the world of Software, Hardware, Networking, and Quality Assurance.
 
 ---
 
-## 👨‍💻 About Me
+<!-- ABOUT ME -->
+
+<h2 align="left">👨‍💻 About Me</h2>
 
 Hello! I'm Galaxy17, an IT student from **Technological University of the Philippines (TUP)**.
 
@@ -90,7 +92,9 @@ Hunting for certifications and learning opportunities
 
 ---
 
-## 🌐 Connect With Me
+<!-- SOCIALS -->
+
+<h2 align="center">🌐 Connect With Me</h2>
 
 <div align="center">
 
@@ -98,7 +102,7 @@ Hunting for certifications and learning opportunities
 <tr>
 <td align="center" width="50%">
 
-<a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/">
+<a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/" target="_blank" rel="noreferrer">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="45" height="45" alt="LinkedIn"/>
 </a>
 
@@ -111,9 +115,7 @@ Hunting for certifications and learning opportunities
 </td>
 <td align="center" width="50%">
 
-<a href="https://discord.com/users/">
 <img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord"/>
-</a>
 
 <br/>
 
@@ -128,6 +130,8 @@ Hunting for certifications and learning opportunities
 </div>
 
 ---
+
+<!-- PROGRAMMING LANGUAGES HEADER -->
 
 <div align="center">
 
@@ -374,16 +378,6 @@ Hunting for certifications and learning opportunities
 ### 🔥 Contribution Streak
 
 <img width="85%" src="https://streak-stats.demolab.com/?user=Galaxy17isCrying&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED" alt="Galaxy17 Contribution Streak"/>
-
-<br/><br/>
-
-### 💻 My Language Leaderboard
-
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Galaxy17isCrying&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&langs_count=8" alt="Galaxy17 Most Used Languages"/>
-
-<br/>
-
-*Ranking based on detected code across my GitHub repositories.*
 
 <br/><br/>
 
