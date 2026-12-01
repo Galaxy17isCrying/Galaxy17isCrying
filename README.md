@@ -1,5 +1,9 @@
 
-# 👋 Hey there! I'm Galaxy17
+<!-- ============================================== -->
+<!--                 GALAXY17 README                -->
+<!-- ============================================== -->
+
+<h1 align="center">👋 Hey there! I'm Galaxy17</h1>
 
 <div align="center">
 
@@ -15,6 +19,8 @@ Exploring the world of Software, Hardware, Networking, and Quality Assurance.
 
 ---
 
+<!-- ABOUT ME -->
+
 ## 👨‍💻 About Me
 
 Hello! I'm Galaxy17, an IT student from **Technological University of the Philippines (TUP)**.
@@ -25,48 +31,48 @@ I'm passionate about understanding how technology works, from hardware component
 
 <table>
 <tr>
-<td width="50%">
+<td align="center" width="50%">
 
-🎓 **Education**
+### 🎓 Education
 
 BSIT Student at TUP
 
 </td>
-<td width="50%">
+<td align="center" width="50%">
 
-🏅 **Certification**
+### 🏅 Certification
 
 Cisco IT Support Certified
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td align="center" width="50%">
 
-🌐 **Community**
+### 🌐 Community
 
 GDG Innovation Community Lead
 
 </td>
-<td width="50%">
+<td align="center" width="50%">
 
-🐛 **Interest**
+### 🐛 Interests
 
 Software Development & QA
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td align="center" width="50%">
 
-🔧 **Passion**
+### 🔧 Passion
 
 Computer Hardware & Networking
 
 </td>
-<td width="50%">
+<td align="center" width="50%">
 
-📜 **Currently**
+### 📜 Currently
 
 Hunting for certifications and learning opportunities
 
@@ -82,6 +88,8 @@ Hunting for certifications and learning opportunities
 
 ---
 
+<!-- SOCIALS -->
+
 ## 🌐 Connect With Me
 
 <div align="center">
@@ -90,8 +98,8 @@ Hunting for certifications and learning opportunities
 <tr>
 <td align="center" width="220">
 
-<a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/" target="_blank" rel="noreferrer">
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="45" height="45" alt="LinkedIn"/>
 </a>
 
 <br/>
@@ -103,7 +111,7 @@ Hunting for certifications and learning opportunities
 </td>
 <td align="center" width="220">
 
-<img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord"/>
+<img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord"/>
 
 <br/>
 
@@ -119,11 +127,15 @@ Hunting for certifications and learning opportunities
 
 ---
 
+<!-- PIXEL ART HEADER -->
+
 <div align="center">
 
-<img width="523" height="107" alt="Programming Languages" src="https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640"/>
+<img width="523" height="107" alt="Programming Languages Header" src="https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640"/>
 
 </div>
+
+<!-- PROGRAMMING LANGUAGES -->
 
 ## 💻 Programming Languages
 
@@ -169,27 +181,29 @@ Hunting for certifications and learning opportunities
 
 ---
 
+<!-- FRONTEND -->
+
 ## 🎨 Frontend Development
 
 <table>
 <tr>
 <td align="center" width="33%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML5"/>
 
 **HTML5**
 
 </td>
 <td align="center" width="33%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS3"/>
 
 **CSS3**
 
 </td>
 <td align="center" width="33%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45" alt="React"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
 
 **React**
 
@@ -199,20 +213,22 @@ Hunting for certifications and learning opportunities
 
 ---
 
+<!-- BACKEND -->
+
 ## ⚙️ Backend Development
 
 <table>
 <tr>
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/>
 
 **Node.js**
 
 </td>
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="45" height="45" alt="Express.js"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express.js"/>
 
 **Express.js**
 
@@ -222,20 +238,22 @@ Hunting for certifications and learning opportunities
 
 ---
 
+<!-- DATABASE -->
+
 ## 🗄️ Databases
 
 <table>
 <tr>
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" alt="MySQL"/>
 
 **MySQL**
 
 </td>
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/>
 
 **PostgreSQL**
 
@@ -244,6 +262,8 @@ Hunting for certifications and learning opportunities
 </table>
 
 ---
+
+<!-- TOOLS -->
 
 ## 🛠️ Tools & Platforms
 
@@ -282,13 +302,15 @@ Hunting for certifications and learning opportunities
 
 ---
 
+<!-- HARDWARE AND CREATIVE -->
+
 ## 🔌 Hardware, Mobile & Creative Tools
 
 <table>
 <tr>
 <td align="center" width="25%">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" width="45" height="45" alt="Android"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="45" height="45" alt="Android"/>
 
 **Android**
 
@@ -319,35 +341,37 @@ Hunting for certifications and learning opportunities
 
 ---
 
-<!-- ================= GITHUB ACTIVITY DASHBOARD ================= -->
+<!-- GITHUB ACTIVITY DASHBOARD -->
 
 <div align="center">
 
-# 📊 GitHub Activity Dashboard
+# 🏆 Galaxy17's GitHub Activity
 
 ### 🔥 Contribution Streak
 
-<img width="90%" src="https://streak-stats.demolab.com?user=Galaxy17isCrying&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED" alt="GitHub Streak Stats"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=Galaxy17isCrying&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
-### 📈 GitHub Statistics
+### 💻 My Language Leaderboard
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Galaxy17isCrying&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=F97316&count_private=true" alt="GitHub Stats"/>
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-used-languages?username=Galaxy17isCrying&theme=github_dark" alt="Most Used Programming Languages"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Galaxy17isCrying&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED" alt="Top Languages"/>
+<br/>
+
+*Ranking based on the amount of code detected across my GitHub repositories.*
 
 <br/><br/>
 
 ### 👀 Profile Visitors
 
-<img src="https://komarev.com/ghpvc/?username=Galaxy17isCrying&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=Galaxy17isCrying&label=PROFILE+VISITORS&color=7C3AED&style=for-the-badge" alt="Profile Visitors"/>
 
 </div>
 
 ---
 
-<!-- ================= FOOTER ================= -->
+<!-- FOOTER -->
 
 <div align="center">
 
