@@ -1,7 +1,7 @@
 
-<!-- ============================================== -->
-<!--                 GALAXY17 README                -->
-<!-- ============================================== -->
+<!-- ============================================ -->
+<!--              GALAXY17 README                 -->
+<!-- ============================================ -->
 
 <h1 align="center">👋 Hey there! I'm Galaxy17</h1>
 
@@ -21,7 +21,7 @@ Exploring the world of Software, Hardware, Networking, and Quality Assurance.
 
 <!-- ABOUT ME -->
 
-## 👨‍💻 About Me
+<h2 align="left">👨‍💻 About Me</h2>
 
 Hello! I'm Galaxy17, an IT student from **Technological University of the Philippines (TUP)**.
 
@@ -29,7 +29,9 @@ I have an IT Support Certification from Cisco and a strong interest in exploring
 
 I'm passionate about understanding how technology works, from hardware components and networking infrastructure to software development and quality assurance.
 
-<table>
+<div align="center">
+
+<table width="85%">
 <tr>
 <td align="center" width="50%">
 
@@ -80,6 +82,8 @@ Hunting for certifications and learning opportunities
 </tr>
 </table>
 
+</div>
+
 <div align="center">
 
 > "Learning never stops. Neither does the certificate hunting."
@@ -90,13 +94,13 @@ Hunting for certifications and learning opportunities
 
 <!-- SOCIALS -->
 
-## 🌐 Connect With Me
+<h2 align="center">🌐 Connect With Me</h2>
 
 <div align="center">
 
-<table>
+<table width="55%">
 <tr>
-<td align="center" width="220">
+<td align="center" width="50%">
 
 <a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/" target="_blank" rel="noreferrer">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="45" height="45" alt="LinkedIn"/>
@@ -109,7 +113,7 @@ Hunting for certifications and learning opportunities
 <a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/">Connect with me</a>
 
 </td>
-<td align="center" width="220">
+<td align="center" width="50%">
 
 <img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord"/>
 
@@ -137,207 +141,171 @@ Hunting for certifications and learning opportunities
 
 <!-- PROGRAMMING LANGUAGES -->
 
-## 💻 Programming Languages
+<h2 align="center">💻 Programming Languages</h2>
 
-<table>
+<div align="center">
+
+<table width="75%">
 <tr>
 <td align="center" width="20%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/>
-
-**C**
-
+<br/><b>C</b>
 </td>
 <td align="center" width="20%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/>
-
-**C++**
-
+<br/><b>C++</b>
 </td>
 <td align="center" width="20%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-
-**Python**
-
+<br/><b>Python</b>
 </td>
 <td align="center" width="20%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
-
-**JavaScript**
-
+<br/><b>JavaScript</b>
 </td>
 <td align="center" width="20%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/>
-
-**TypeScript**
-
+<br/><b>TypeScript</b>
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
 <!-- FRONTEND -->
 
-## 🎨 Frontend Development
+<h2 align="center">🎨 Frontend Development</h2>
 
-<table>
+<div align="center">
+
+<table width="55%">
 <tr>
 <td align="center" width="33%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML5"/>
-
-**HTML5**
-
+<br/><b>HTML5</b>
 </td>
 <td align="center" width="33%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS3"/>
-
-**CSS3**
-
+<br/><b>CSS3</b>
 </td>
 <td align="center" width="33%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
-
-**React**
-
+<br/><b>React</b>
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
 <!-- BACKEND -->
 
-## ⚙️ Backend Development
+<h2 align="center">⚙️ Backend Development</h2>
 
-<table>
+<div align="center">
+
+<table width="45%">
 <tr>
 <td align="center" width="50%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/>
-
-**Node.js**
-
+<br/><b>Node.js</b>
 </td>
 <td align="center" width="50%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express.js"/>
-
-**Express.js**
-
+<br/><b>Express.js</b>
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
 <!-- DATABASE -->
 
-## 🗄️ Databases
+<h2 align="center">🗄️ Databases</h2>
 
-<table>
+<div align="center">
+
+<table width="45%">
 <tr>
 <td align="center" width="50%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" alt="MySQL"/>
-
-**MySQL**
-
+<br/><b>MySQL</b>
 </td>
 <td align="center" width="50%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/>
-
-**PostgreSQL**
-
+<br/><b>PostgreSQL</b>
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
 <!-- TOOLS -->
 
-## 🛠️ Tools & Platforms
+<h2 align="center">🛠️ Tools & Platforms</h2>
 
-<table>
+<div align="center">
+
+<table width="65%">
 <tr>
 <td align="center" width="25%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
-
-**VS Code**
-
+<br/><b>VS Code</b>
 </td>
 <td align="center" width="25%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-
-**Git**
-
+<br/><b>Git</b>
 </td>
 <td align="center" width="25%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
-
-**GitHub**
-
+<br/><b>GitHub</b>
 </td>
 <td align="center" width="25%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
-
-**Linux**
-
+<br/><b>Linux</b>
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
 <!-- HARDWARE AND CREATIVE -->
 
-## 🔌 Hardware, Mobile & Creative Tools
+<h2 align="center">🔌 Hardware, Mobile & Creative Tools</h2>
 
-<table>
+<div align="center">
+
+<table width="65%">
 <tr>
 <td align="center" width="25%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="45" height="45" alt="Android"/>
-
-**Android**
-
+<br/><b>Android</b>
 </td>
 <td align="center" width="25%">
-
 <img src="https://cdn.simpleicons.org/arduino/00979D" width="45" height="45" alt="Arduino"/>
-
-**Arduino**
-
+<br/><b>Arduino</b>
 </td>
 <td align="center" width="25%">
-
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="45" height="45" alt="Flutter"/>
-
-**Flutter**
-
+<br/><b>Flutter</b>
 </td>
 <td align="center" width="25%">
-
 <img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" width="45" height="45" alt="Adobe Illustrator"/>
-
-**Illustrator**
-
+<br/><b>Illustrator</b>
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -349,17 +317,17 @@ Hunting for certifications and learning opportunities
 
 ### 🔥 Contribution Streak
 
-<img width="90%" src="https://streak-stats.demolab.com?user=Galaxy17isCrying&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED" alt="GitHub Contribution Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=Galaxy17isCrying&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
 ### 💻 My Language Leaderboard
 
-<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-used-languages?username=Galaxy17isCrying&theme=github_dark" alt="Most Used Programming Languages"/>
+<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Galaxy17isCrying&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&langs_count=8" alt="Galaxy17 Most Used Languages"/>
 
 <br/>
 
-*Ranking based on the amount of code detected across my GitHub repositories.*
+*Ranking based on detected code across my GitHub repositories.*
 
 <br/><br/>
 
