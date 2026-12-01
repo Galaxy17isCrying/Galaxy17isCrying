@@ -1,7 +1,5 @@
 
-<!-- ================= HEADER ================= -->
-
-<h1 align="center">👋 Hey there! I'm Galaxy17</h1>
+# 👋 Hey there! I'm Galaxy17
 
 <div align="center">
 
@@ -16,8 +14,6 @@ Exploring the world of Software, Hardware, Networking, and Quality Assurance.
 </div>
 
 ---
-
-<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
@@ -86,8 +82,6 @@ Hunting for certifications and learning opportunities
 
 ---
 
-<!-- ================= SOCIALS ================= -->
-
 ## 🌐 Connect With Me
 
 <div align="center">
@@ -97,21 +91,19 @@ Hunting for certifications and learning opportunities
 <td align="center" width="220">
 
 <a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="45" height="45" alt="LinkedIn"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40" alt="LinkedIn"/>
 </a>
 
 <br/>
 
 **LinkedIn**
 
-<a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/">
-Connect with me
-</a>
+<a href="https://www.linkedin.com/in/kent-michael-leoj-malinao-649141442/">Connect with me</a>
 
 </td>
 <td align="center" width="220">
 
-<img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord"/>
+<img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord"/>
 
 <br/>
 
@@ -127,15 +119,11 @@ Connect with me
 
 ---
 
-<!-- ================= PIXEL ART HEADER ================= -->
-
 <div align="center">
 
 <img width="523" height="107" alt="Programming Languages" src="https://github.com/user-attachments/assets/a20df3a4-6d31-47c7-822c-a86959b8b640"/>
 
 </div>
-
-<!-- ================= PROGRAMMING LANGUAGES ================= -->
 
 ## 💻 Programming Languages
 
@@ -179,7 +167,7 @@ Connect with me
 </tr>
 </table>
 
-<!-- ================= FRONTEND ================= -->
+---
 
 ## 🎨 Frontend Development
 
@@ -209,7 +197,7 @@ Connect with me
 </tr>
 </table>
 
-<!-- ================= BACKEND ================= -->
+---
 
 ## ⚙️ Backend Development
 
@@ -232,7 +220,7 @@ Connect with me
 </tr>
 </table>
 
-<!-- ================= DATABASE ================= -->
+---
 
 ## 🗄️ Databases
 
@@ -255,7 +243,7 @@ Connect with me
 </tr>
 </table>
 
-<!-- ================= TOOLS ================= -->
+---
 
 ## 🛠️ Tools & Platforms
 
@@ -292,7 +280,7 @@ Connect with me
 </tr>
 </table>
 
-<!-- ================= HARDWARE AND CREATIVE ================= -->
+---
 
 ## 🔌 Hardware, Mobile & Creative Tools
 
@@ -331,11 +319,37 @@ Connect with me
 
 ---
 
-<!-- ================= FOOTER ================= -->
+<!-- ================= GITHUB ACTIVITY DASHBOARD ================= -->
 
 <div align="center">
 
-<img width="267" height="90" alt="Galaxy17 Footer Art" src="https://github.com/user-attachments/assets/61048c91-d2b1-4cba-ab2d-90215772cb76"/>
+# 📊 GitHub Activity Dashboard
+
+### 🔥 Contribution Streak
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Galaxy17isCrying&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=F97316&currStreakLabel=7C3AED" alt="GitHub Streak Stats"/>
+
+<br/><br/>
+
+### 📈 GitHub Statistics
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Galaxy17isCrying&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=F97316&count_private=true" alt="GitHub Stats"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Galaxy17isCrying&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED" alt="Top Languages"/>
+
+<br/><br/>
+
+### 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=Galaxy17isCrying&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Visitors"/>
+
+</div>
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
 
 ### 🍚 Thanks for visiting my profile!
 
